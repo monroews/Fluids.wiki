@@ -1,20 +1,21 @@
 Welcome to the Fluids wiki!
 
-* [00 Introduction]()
-01 Fluid Properties
-021 Statics
-022 Static Surface Forces
-03 Bernoulli
-04 Fluid Kinematics
-05 Control Volume
-06 Differential Equations
-07 Dimensional Analysis
-08 Viscous Flow
-09 External Flows
-10 Viscous Flow open channel
-12 Wrap Up
-Catskill_Aqueduct_photos
-pool with a deep end
-Prelim 1 review
-Prelim 2 results
-Review for 2nd prelim
+* [00_Introduction](https://github.com/monroews/Fluids/raw/master/00_Introduction.pptx)
+* [01_Fluid_Properties
+* [021_Statics
+* [022_Static_Surface_Forces
+* [03_Bernoulli
+* [04_Fluid_Kinematics
+* [05_Control_Volume
+* [06_Differential_Equations
+* [07_Dimensional_Analysis
+* [08_Viscous_Flow
+* [09_External_Flows
+* [10_Viscous_Flow_open_channel
+* [12_Wrap_Up
+* [Catskill_Aqueduct_photos
+* [pool_with_a_deep_end
+* [Prelim_1_review
+* [Prelim_2_review
+* [Prelim_2_results
+

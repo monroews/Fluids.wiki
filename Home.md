@@ -1,21 +1,21 @@
 Welcome to the Fluids wiki!
 
 * [00_Introduction](https://github.com/monroews/Fluids/raw/master/00_Introduction.pptx)
-* [01_Fluid_Properties
-* [021_Statics
-* [022_Static_Surface_Forces
-* [03_Bernoulli
-* [04_Fluid_Kinematics
-* [05_Control_Volume
-* [06_Differential_Equations
-* [07_Dimensional_Analysis
-* [08_Viscous_Flow
-* [09_External_Flows
-* [10_Viscous_Flow_open_channel
-* [12_Wrap_Up
-* [Catskill_Aqueduct_photos
-* [pool_with_a_deep_end
-* [Prelim_1_review
-* [Prelim_2_review
-* [Prelim_2_results
+* [01_Fluid_Properties](https://github.com/monroews/Fluids/raw/master/01_Fluid_Properties.pptx)
+* [021_Statics](https://github.com/monroews/Fluids/raw/master/021_Statics.pptx)
+* [022_Static_Surface_Forces](https://github.com/monroews/Fluids/raw/master/022_Static_Surface_Forces.pptx)
+* [03_Bernoulli](https://github.com/monroews/Fluids/raw/master/03_Bernoulli.pptx)
+* [04_Fluid_Kinematics](https://github.com/monroews/Fluids/raw/master/04_Fluid_Kinematics.pptx)
+* [05_Control_Volume](https://github.com/monroews/Fluids/raw/master/05_Control_Volume.pptx)
+* [06_Differential_Equations](https://github.com/monroews/Fluids/raw/master/06_Differential_Equations.pptx)
+* [07_Dimensional_Analysis](https://github.com/monroews/Fluids/raw/master/07_Dimensional_Analysis.pptx)
+* [08_Viscous_Flow](https://github.com/monroews/Fluids/raw/master/08_Viscous_Flow.pptx)
+* [09_External_Flows](https://github.com/monroews/Fluids/raw/master/09_External_Flows.pptx)
+* [10_Viscous_Flow_open_channel](https://github.com/monroews/Fluids/raw/master/10_Viscous_Flow_open_channel.pptx)
+* [12_Wrap_Up](https://github.com/monroews/Fluids/raw/master/12_Wrap_Up.pptx)
+* [Catskill_Aqueduct_photos](https://github.com/monroews/Fluids/raw/master/Catskill_Aqueduct_photos.pptx)
+* [pool_with_a_deep_end](https://github.com/monroews/Fluids/raw/master/pool_with_a_deep_end.pptx)
+* [Prelim_1_review](https://github.com/monroews/Fluids/raw/master/Prelim_1_review.pptx)
+* [Prelim_2_review](https://github.com/monroews/Fluids/raw/master/Prelim_2_review.pptx)
+* [Prelim_2_results](https://github.com/monroews/Fluids/raw/master/Prelim_2_results.pptx)
 
